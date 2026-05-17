@@ -54,4 +54,16 @@ smartcloset-ai/
 ├── index.html
 ├── style.css
 ├── script.js
-└── assets/
+
+**##Future Improvements**
+Real AI chatbot integration
+User authentication
+Virtual try-on system
+AI fashion recommendation engine
+Backend integration
+Wardrobe image upload
+Personalized AI styling dashboard
+
+Internship Task
+
+This project was developed as part of the SkillCraft Technology Internship Program.
